@@ -1,4 +1,9 @@
-# Solutionクラスの定義
+#問題: Roman to Integer
+#ローマ数字を整数に変換する問題です。
+#ローマ数字は特定の規則に従って表現され、特定の文字の組み合わせで整数を表します。
+#詳しい説明は、LeetCodeの問題ページを参照してください。
+#https://leetcode.com/problems/roman-to-integer/
+#解法: 各ローマ数字の値を辞書で管理し、文字列を一文字ずつ処理して整数値に変換します。
 class Solution:
     def romanToInt(self, s: str) -> int:
         # ローマ数字とその対応する整数値を保持する辞書

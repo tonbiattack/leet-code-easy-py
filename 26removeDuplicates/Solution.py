@@ -1,6 +1,11 @@
 from typing import List
 
-# Solutionクラスを定義します。このクラスのメソッドとして解法を実装します。
+# 問題: Remove Duplicates from Sorted Array
+# ソートされた配列から重複を取り除き、新しい長さを返す問題です。
+# 解法: setを使用して重複を取り除き、ソートされた状態を保ちます。
+# 解法: 元のリストを直接上書きすることで、メモリ効率を良くします。
+# 詳しい説明は、LeetCodeの問題ページを参照してください。
+# https://leetcode.com/problems/remove-duplicates-from-sorted-array/
 class Solution:
     # removeDuplicatesメソッドはソート済みのリストから重複を取り除き、新しい長さを返します。
     def removeDuplicates(self, nums: List[int]) -> int:

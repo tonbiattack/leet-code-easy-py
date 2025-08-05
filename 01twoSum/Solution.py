@@ -1,6 +1,8 @@
 from typing import List
 
-
+# 問題: Two Sum
+# リスト内の2つの数値の和がターゲットと等しくなるインデックスを返す
+# 解説: この問題は、ハッシュマップを使用して効率的に解決できます。
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
         numMap = {}
